@@ -1,0 +1,64 @@
+# ---> VisualStudioCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+!*.code-workspace
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+# ==========================================
+# macOS System Files & Metadata
+# ==========================================
+
+# General OS X / macOS metadata files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon headers and custom folder icons
+Icon?
+._*
+
+# Thumbnails and system databases
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Volume databases and metadata
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Files created by desktop management software
+Files.bbs
+
+# Apple Desktop Services Store
+.AppleDB
+.AppleDesktop
+
+# Network directory files (created when browsing remote shares)
+.apdisk
+
+
+# ==========================================
+# macOS Applications & Editors
+# ==========================================
+
+# Xcode / Apple Developer Tools
+*.mode1v3
+*.mode2v3
+*.storyboard.appicon
+*.pbxuser
+*.perspectivev3
+xcuserdata/
+
+# TextEdit / Archive metadata
+*.archive
+
+# iCloud Drive syncing metadata
+*.icloud
+
+Claude outputs/
